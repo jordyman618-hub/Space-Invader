@@ -2,8 +2,9 @@ import pygame
 
 
 class Player():
-    def __init__(self, hp, defense, x, y, width, height):
+    def __init__(self, hp, is_alive, defense, x, y, width, height):
         self.hp =hp
+        self.is_alive = is_alive
        # self.attack = attack
         self.defense = defense
         self.x =x
